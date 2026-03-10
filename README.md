@@ -1,13 +1,7 @@
 # Antigravity
 
 Static CV website for Nikolas Roussos.
-
-## Installed tooling check
-
-- `Git` was installed during setup.
-- `Python` was already installed.
-- `pypdf` was installed to extract content from the source CV PDF.
-- `Node.js` was not installed because the Windows installer prompt was canceled, but this project does not require it.
+It highlights my skills and experience.
 
 ## Run locally
 
